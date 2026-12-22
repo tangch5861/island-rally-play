@@ -1,4 +1,4 @@
-const prefix='island-rally-web-',version=prefix+'5.0.3'
+const prefix='island-rally-web-',version=prefix+'6.0.0'
 const root=new URL('./',self.registration.scope).href
 const assets=['manifest.webmanifest','icon192.png','icon512.png'].map(x=>root+x)
 self.addEventListener('install',event=>event.waitUntil((async()=>{
